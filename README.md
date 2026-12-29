@@ -6,7 +6,7 @@ This project focuses on Customer Sales Data Analysis, Data Cleaning, Data Inspec
 The project works with raw customer sales data, performs data cleaning and preprocessing, and generates a cleaned dataset for further analysis and visualization.
 
 The main objective is to understand the customer sales dataset, identify patterns and trends, and prepare the data for meaningful business insights through exploratory data analysis.
-
+```
 📂 Project Structure
 text
 sneha_Project/
@@ -34,7 +34,7 @@ sneha_Project/
 ├── README.md
 │
 └── Requirment.txt
-
+```
 📁 Folder and File Description
 ## 1. DATA
 
